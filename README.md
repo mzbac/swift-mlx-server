@@ -287,3 +287,7 @@ When using VLM mode, message content can be structured in different ways:
   ```
 
 The server will process these fragments appropriately for supported visual language models.
+
+## License
+
+Original work by Anchen Li is licensed under [MITNC-1.0](LICENSE). Third-party code and dependencies, including Apple and MLX components, remain subject to their own licenses.
